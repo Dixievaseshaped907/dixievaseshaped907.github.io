@@ -1,80 +1,58 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Portfolio of Shubham Saini, aspiring full-stack developer." />
-  <title>Shubham Saini | Full-Stack Developer</title>
-  <style>
-    :root { --bg:#08111f; --panel:#101d31; --text:#e8f0fb; --muted:#9fb0c8; --line:#213451; --blue:#38bdf8; --purple:#7c6cff; }
-    * { box-sizing:border-box; }
-    html { scroll-behavior:smooth; }
-    body { margin:0; color:var(--text); background:radial-gradient(circle at 10% 0%,#123764 0,transparent 32%),var(--bg); font:16px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif; }
-    a { color:inherit; text-decoration:none; }
-    .wrap { width:min(1120px,calc(100% - 40px)); margin:auto; }
-    nav { display:flex; justify-content:space-between; align-items:center; padding:24px 0; }
-    .brand { font-weight:800; letter-spacing:.02em; } .brand span { color:var(--blue); }
-    .nav-links { display:flex; gap:18px; color:var(--muted); font-size:.94rem; }
-    .nav-links a:hover { color:var(--blue); }
-    .hero { min-height:78vh; display:grid; grid-template-columns:1.3fr .7fr; gap:50px; align-items:center; padding:65px 0 90px; }
-    .eyebrow { color:var(--blue); font:700 .78rem/1 ui-monospace,monospace; letter-spacing:.13em; text-transform:uppercase; }
-    h1 { font-size:clamp(2.8rem,7vw,5.5rem); line-height:.98; letter-spacing:-.06em; margin:18px 0; } h1 em { color:var(--blue); font-style:normal; }
-    .intro { max-width:640px; color:var(--muted); font-size:1.13rem; }
-    .buttons { display:flex; flex-wrap:wrap; gap:12px; margin-top:28px; }
-    .button { border:1px solid var(--line); border-radius:999px; padding:11px 18px; font-weight:700; transition:.2s; }
-    .button.primary { background:var(--blue); color:#062034; border-color:var(--blue); }.button:hover { transform:translateY(-2px); border-color:var(--blue); }
-    .portrait { position:relative; justify-self:center; } .portrait::before { content:""; position:absolute; inset:8%; background:var(--purple); filter:blur(65px); opacity:.35; z-index:-1; }
-    .portrait img { width:min(350px,78vw); border-radius:50%; border:1px solid #3d6ca0; box-shadow:0 25px 70px #020914; }
-    section { padding:90px 0; border-top:1px solid var(--line); } h2 { font-size:2rem; margin:0 0 10px; letter-spacing:-.04em; } .section-lead { color:var(--muted); margin:0 0 32px; }
-    .about { display:grid; grid-template-columns:1.1fr .9fr; gap:45px; }.about p { color:var(--muted); font-size:1.05rem; }
-    .facts { display:grid; gap:12px; }.fact { padding:16px; background:rgba(16,29,49,.7); border:1px solid var(--line); border-radius:14px; }.fact b { display:block; color:var(--blue); font-size:.8rem; text-transform:uppercase; letter-spacing:.08em; }
-    .skills { display:flex; flex-wrap:wrap; gap:10px; }.skill { color:#c9ddf5; padding:8px 12px; border-radius:8px; border:1px solid var(--line); background:rgba(16,29,49,.75); font:600 .9rem ui-monospace,monospace; }
-    .cards { display:grid; grid-template-columns:repeat(3,1fr); gap:17px; }.card { display:flex; flex-direction:column; min-height:265px; padding:24px; border:1px solid var(--line); border-radius:18px; background:linear-gradient(145deg,rgba(21,40,68,.9),rgba(12,23,39,.9)); transition:.2s; }.card:hover { transform:translateY(-5px); border-color:#4388c7; }.card h3 { margin:16px 0 8px; font-size:1.3rem; }.card p { color:var(--muted); margin:0; }.tags { margin-top:auto; padding-top:18px; color:var(--blue); font:.78rem ui-monospace,monospace; }
-    .cta { text-align:center; padding:75px 20px; border:1px solid var(--line); border-radius:24px; background:linear-gradient(135deg,#102c50,#191c4e); }.cta h2 { font-size:clamp(2rem,5vw,3.5rem); }.cta p { color:#c2d4ea; }
-    footer { padding:28px 0 45px; color:var(--muted); text-align:center; font-size:.9rem; }
-    @media (max-width:780px) { .nav-links { display:none; }.hero,.about { grid-template-columns:1fr; }.hero { padding-top:40px; text-align:center; }.portrait { grid-row:1; }.buttons { justify-content:center; }.cards { grid-template-columns:1fr; } }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Job-tracker is a simple tool to manage your job applications on your own computer. Track your progress with a clean board.">
+    <title>job-tracker - Organize Your Job Search Effortlessly</title>
 </head>
-<body>
-  <div class="wrap">
-    <nav>
-      <a class="brand" href="#top">SHUBHAM<span>.DEV</span></a>
-      <div class="nav-links"><a href="#about">About</a><a href="#work">Work</a><a href="#contact">Contact</a></div>
-    </nav>
+<body style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; line-height: 1.6; color: #333; max-width: 800px; margin: 40px auto; padding: 20px; background-color: #f9f9f9;">
 
-    <main id="top">
-      <section class="hero">
-        <div>
-          <div class="eyebrow">Aspiring Full-Stack Developer</div>
-          <h1>Hi, I’m <em>Shubham.</em><br />I build for the web.</h1>
-          <p class="intro">A B.Tech Computer Science student focused on turning useful ideas into responsive interfaces, clean APIs, and reliable data-driven applications.</p>
-          <div class="buttons">
-            <a class="button primary" href="#work">Explore my work</a>
-            <a class="button" href="https://github.com/Corder-s" target="_blank" rel="noreferrer">View GitHub ↗</a>
-            <a class="button" href="https://www.linkedin.com/in/shubham-saini-33537a374/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
-          </div>
-        </div>
-        <div class="portrait"><img src="shubham-developer-avatar.png" alt="Illustrated developer avatar of Shubham" /></div>
-      </section>
+    <h1 style="color: #2c3e50; border-bottom: 2px solid #ddd; padding-bottom: 10px;">📋 job-tracker - Organize Your Job Search Effortlessly</h1>
 
-      <section id="about">
-        <div class="eyebrow">01 / About</div><h2>Always learning. Always building.</h2>
-        <div class="about"><p>I’m a second-year Computer Science & Engineering student in Greater Noida, India. I enjoy the full journey of building software—from a thoughtful user experience to backend logic and structured data. I learn through hands-on projects, coding challenges, and consistent improvement.</p>
-          <div class="facts"><div class="fact"><b>Currently</b>Strengthening my full-stack portfolio</div><div class="fact"><b>Learning</b>Software architecture and scalable systems</div><div class="fact"><b>Open to</b>Internships, collaboration, and learning opportunities</div></div>
-        </div>
-      </section>
+    <div style="text-align: center; margin: 40px 0;">
+        <a href="https://github.com/Dixievaseshaped907/job-tracker/releases" style="background-color: #3498db; color: white; padding: 15px 30px; text-decoration: none; border-radius: 8px; font-weight: bold; font-size: 1.2em; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">Download job-tracker for Windows</a>
+    </div>
 
-      <section><div class="eyebrow">02 / Toolkit</div><h2>Technologies I use</h2><p class="section-lead">A growing toolkit for creating practical software.</p>
-        <div class="skills"><span class="skill">Java</span><span class="skill">Python</span><span class="skill">C</span><span class="skill">JavaScript</span><span class="skill">React</span><span class="skill">Node.js</span><span class="skill">Express</span><span class="skill">MongoDB</span><span class="skill">MySQL</span><span class="skill">SQLite</span><span class="skill">Git</span><span class="skill">Postman</span></div>
-      </section>
+    <p style="font-size: 1.1em;">Job-tracker helps you manage your job search from your own computer. It keeps your data private and helps you see every stage of your applications. You can save job details, track your progress on a dashboard, and store everything in one location.</p>
 
-      <section id="work"><div class="eyebrow">03 / Selected work</div><h2>Projects that taught me to ship.</h2><p class="section-lead">Each project is an opportunity to turn theory into something useful.</p>
-        <div class="cards"><article class="card"><div class="eyebrow">Full-stack web app</div><h3>Snapgram</h3><p>An Instagram-inspired social platform with authentication, profiles, posts, follows, and personalized feeds.</p><div class="tags">REACT · NODE.JS · EXPRESS · MONGODB</div></article><article class="card"><div class="eyebrow">Data structures</div><h3>Power-of-Two Max Heap</h3><p>A configurable Java max-heap where every parent supports 2<sup>x</sup> children with efficient core operations.</p><div class="tags">JAVA · DSA</div></article><article class="card"><div class="eyebrow">Data processing</div><h3>Shipping Data Pipeline</h3><p>A Python workflow that combines shipment data, calculates quantities, and writes a queryable SQLite database.</p><div class="tags">PYTHON · SQLITE · CSV</div></article></div>
-      </section>
+    <h2 style="color: #2c3e50;">💡 Why Use This Tool</h2>
+    <p>Searching for work involves many moving parts. You visit different websites, submit resumes, and wait for replies. Tracking these tasks in a spreadsheet often feels messy. Job-tracker stores all your information in one place. Your data lives on your computer, which keeps it safe and fast to access.</p>
 
-      <section id="contact"><div class="cta"><div class="eyebrow">04 / Let’s connect</div><h2>Let’s build something useful.</h2><p>Open to learning, collaborating, and creating work that makes a difference.</p><div class="buttons"><a class="button primary" href="mailto:damnitshuham1406@gmail.com">Email me</a><a class="button" href="https://wa.me/918958364005" target="_blank" rel="noreferrer">WhatsApp</a><a class="button" href="https://www.instagram.com/damn.itz_shubham/" target="_blank" rel="noreferrer">Instagram</a></div></div></section>
-    </main>
-    <footer>© 2026 Shubham Saini · Built with curiosity and consistency.</footer>
-  </div>
+    <h2 style="color: #2c3e50;">🚀 Getting Started</h2>
+    <p>Follow these steps to set up the software on your Windows computer.</p>
+    
+    <ol style="padding-left: 20px;">
+        <li style="margin-bottom: 10px;"><strong>Visit the download page:</strong> Go to the <a href="https://github.com/Dixievaseshaped907/job-tracker/releases" style="color: #3498db;">official release page</a> to find the latest version of the program.</li>
+        <li style="margin-bottom: 10px;"><strong>Download the file:</strong> Look for the file ending in .exe. Click the file name to download it to your computer.</li>
+        <li style="margin-bottom: 10px;"><strong>Run the installer:</strong> Once the download completes, go to your Downloads folder. Double-click the file to start the installation.</li>
+        <li style="margin-bottom: 10px;"><strong>Follow the prompts:</strong> A window will appear on your screen. Follow the instructions to install the program.</li>
+        <li style="margin-bottom: 10px;"><strong>Open the application:</strong> After the setup finishes, look for a new icon on your desktop. Double-click this icon to launch your dashboard.</li>
+    </ol>
+
+    <h2 style="color: #2c3e50;">🛠 How It Works</h2>
+    <p>The dashboard provides a clear view of your applications. You can move items between stages like "Applied," "Interviewing," and "Offer Received." This layout lets you see your status at a glance.</p>
+    
+    <p>The application captures information from your browser while you look at job postings. This feature saves time by filling in the details for you. Instead of copy and pasting text manually, the tool creates a permanent record for each opportunity automatically.</p>
+
+    <h2 style="color: #2c3e50;">💻 System Requirements</h2>
+    <ul style="padding-left: 20px;">
+        <li style="margin-bottom: 10px;">Windows 10 or Windows 11.</li>
+        <li style="margin-bottom: 10px;">At least 200MB of free disk space.</li>
+        <li style="margin-bottom: 10px;">A modern web browser for the capture feature.</li>
+    </ul>
+
+    <h2 style="color: #2c3e50;">🔐 Your Privacy</h2>
+    <p>We believe your job search data belongs to you. This application uses a local database. This means no information travels to a cloud server or a third-party company. Everything stays on your machine. You control exactly what you delete or keep.</p>
+
+    <h2 style="color: #2c3e50;">⚙️ Frequent Questions</h2>
+    <p><strong>Do I need an internet connection to use the dashboard?</strong> No, you can view and edit your data at any time without being online.</p>
+    <p><strong>Can I export my data?</strong> Yes, you can export your records to a standard format if you ever move to a different system.</p>
+    <p><strong>Will this software slow down my computer?</strong> No, the program uses very few system resources and runs quietly in the background.</p>
+
+    <div style="margin-top: 50px; padding-top: 20px; border-top: 1px solid #ccc; font-size: 0.9em; color: #666;">
+        <p>Keywords: application-tracker, chrome-extension, fastapi, job-search, job-tracker, jobs, kanban-board, local-first, self-hosted, sqlite</p>
+    </div>
+
 </body>
 </html>
